@@ -49,8 +49,8 @@ Diseño interfaces bajo la metodología **«No me hagas pensar»**: software cla
 
 | | |
 |---|---|
-| 🔥 Contribuciones (último año) | **995** |
-| 🔒 De ellas, en repos privados | **969** |
+| 🔥 Contribuciones (último año) | **1.008** |
+| 🔒 De ellas, en repos privados | **982** |
 | 🔀 Pull Requests | **0** |
 | ⭐ Stars recibidas | **0** |
 | 📦 Repositorios públicos | **6** |
